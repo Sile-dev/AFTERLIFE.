@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#090b0d">
+  <meta name="description" content="AFTERLIFE — an original open-world gangster story set in Greyhaven, created by SILE DEV.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/afterlife-mark.svg" type="image/svg+xml">
+  <title>AFTERLIFE — sile-dev</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="boot" class="boot">
+    <div class="studio">SILE DEV <span>PRESENTS</span></div>
+    <div class="boot-title">AFTERLIFE</div>
+    <div class="boot-line"></div>
+    <div class="boot-sub">A CITY THAT NEVER FORGETS</div>
+    <div class="boot-scene"><i></i><i></i><i></i><b>GREYHAVEN / 02:17 AM</b></div>
+    <div class="boot-foot">LOADING THE STREETS…</div>
+  </div>
+
+  <main id="game-shell" class="hidden">
+    <canvas id="game"></canvas>
+    <div class="topbar">
+      <div class="brand">AFTER<span>LIFE</span><small> SILE-DEV ORIGINAL</small></div>
+      <div class="wanted"><span>HEAT</span><b id="heat">☆☆☆☆☆</b></div>
+      <div class="cash" id="cash">₦ 2,500</div>
+    </div>
+
+    <section class="mission-card" id="mission-card">
+      <div class="eyebrow">CURRENT OBJECTIVE</div>
+      <h2 id="mission-title">A CITY OF STRANGERS</h2>
+      <p id="mission-text">Find DRE at the basketball court. He has information about your brother.</p>
+      <div class="mission-distance" id="mission-distance">OBJECTIVE: 140 M</div>
+    </section>
+
+    <div class="location" id="location">EASTSIDE — OLD QUARTER</div>
+    <div class="crosshair">+</div>
+    <div class="toast" id="toast">Welcome to the city.</div>
+
+    <div class="bottom-left">
+      <div class="mini-map">
+        <div class="map-road r1"></div><div class="map-road r2"></div>
+        <div class="map-player"></div><div class="map-target"></div>
+      </div>
+      <div class="health-wrap">
+        <div class="stat-label">HEALTH</div><div class="bar"><i id="health-bar"></i></div>
+        <div class="stat-label armor-label">STAMINA</div><div class="bar stamina"><i id="stamina-bar"></i></div>
+      </div>
+    </div>
+
+    <div class="controls" id="touch-controls">
+      <div class="stick-area" id="stick-area"><div class="stick" id="stick"></div></div>
+      <div class="right-controls">
+        <button id="run-btn" class="control-btn">RUN</button>
+        <button id="interact-btn" class="control-btn action">ACT</button>
+        <button id="jump-btn" class="control-btn">JUMP</button>
+      </div>
+    </div>
+
+    <div class="interaction" id="interaction">TAP ACT TO INTERACT</div>
+    <div class="pause-menu hidden" id="pause-menu">
+      <div class="pause-panel">
+        <div class="eyebrow">SILE-DEV ORIGINAL</div>
+        <h1>AFTERLIFE</h1>
+        <p>THE CITY IS YOURS TO SURVIVE.</p>
+        <button id="resume-btn">RESUME GAME</button>
+        <button id="restart-btn" class="secondary">NEW GAME / RESET SAVE</button>
+        <div class="pause-note">WASD / ARROWS TO MOVE · SHIFT TO RUN · E TO ACT · SPACE TO JUMP · ESC TO PAUSE</div>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="./src/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "AFTERLIFE — SILE DEV",
+  "short_name": "AFTERLIFE",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#090b0d",
+  "theme_color": "#090b0d",
+  "icons": [{"src":"./assets/afterlife-mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
